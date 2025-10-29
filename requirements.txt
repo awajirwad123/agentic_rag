@@ -1,0 +1,71 @@
+# Core LangGraph and LangChain
+langgraph>=0.2.0
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.20
+
+# Vector Stores
+chromadb>=0.4.0
+# pinecone-client>=3.0.0  # Uncomment if using Pinecone
+# weaviate-client>=3.0.0  # Uncomment if using Weaviate
+
+# Document Processing
+pypdf>=3.17.0
+python-docx>=1.0.0
+beautifulsoup4>=4.12.0
+unstructured>=0.10.0
+
+# Embeddings & Models
+openai>=1.0.0
+tiktoken>=0.5.0
+sentence-transformers>=2.2.0  # For local embeddings
+
+# API Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+
+# LangServe (optional deployment)
+langserve[all]>=0.0.30
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+aiohttp>=3.9.0
+
+# Monitoring & Logging
+prometheus-client>=0.19.0
+structlog>=23.2.0
+
+# Evaluation
+ragas>=0.1.0  # RAG evaluation framework
+datasets>=2.14.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+httpx>=0.25.0  # For FastAPI testing
+
+# Development
+black>=23.11.0
+flake8>=6.1.0
+mypy>=1.7.0
+ipython>=8.17.0
+jupyter>=1.0.0
+
+# Optional: Additional Tools
+# google-search-results>=2.4.2  # For web search
+# wikipedia-api>=0.6.0  # For Wikipedia
+# wolframalpha>=5.0.0  # For computational knowledge
+
+# Database (if using SQL)
+# sqlalchemy>=2.0.0
+# psycopg2-binary>=2.9.0  # PostgreSQL
+
+# Caching
+# redis>=5.0.0
+
+# Production
+# gunicorn>=21.2.0  # Production WSGI server
+# sentry-sdk>=1.38.0  # Error tracking
